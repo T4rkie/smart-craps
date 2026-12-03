@@ -1,7 +1,5 @@
 # Smart Craps
 
-link to presentation slides: https://docs.google.com/presentation/d/18Qs_Gm27Im3rR3e7xMQmxd_sUtW2cIY5TdgAaYh_3Pg/view
-
 M E 369P final project, Team 9 (Sam Moon, John Shaheen, Tariq Wrensford).
 
 You roll real dice under a webcam. The program reads the dots, plays craps with your money, and checks if the dice are fair.
